@@ -2,7 +2,7 @@
 
 # ============================================================
 # Python Exam: Anime Data (Jikan.json)
-# Name: ______________________    Date: ______________
+# Name: Benjamin Mirzo    Date: 12/2/2026
 # ============================================================
 # Keep Jikan.json in the same folder as this file.
 # Write your code in the space under each question.
