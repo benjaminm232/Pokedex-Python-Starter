@@ -53,7 +53,7 @@ data = [
 # price greater than 50. Then print how many items there were.
 # ------------------------------------------------------------
 
-count = 0
+""" count = 0
 
 for order in data:
     for item in order["items"]:
@@ -62,6 +62,7 @@ for order in data:
             count += 1
 
 print(count)
+ """
 
 # ------------------------------------------------------------
 # Q2. Accumulator
@@ -71,8 +72,17 @@ print(count)
 # have a weight? What type of data is weight stored as?
 # ------------------------------------------------------------
 
+""" total_weight = 0
+thing_count = 0
 
+for order in data:
+    for item in order["items"]:
+        if "weight" in item:
+            total_weight += float(item["weight"])
+            thing_count += 1
 
+average_weight = total_weight / thing_count
+print(round(average_weight, 2)) """
 
 # ------------------------------------------------------------
 # Q3. Finding the maximum
@@ -80,7 +90,18 @@ print(count)
 # name of the order it belongs to.
 # ------------------------------------------------------------
 
+e_sku = None
+e_price = 0
+e_order = None
 
+for order in data:
+    for item in order["items"]:
+        if item["price"] > e_price:
+            e_sku = item["sku"]
+            e_price = item["price"]
+            e_order = order["name"]
+
+print(e_sku, e_price, e_order)
 
 
 # ------------------------------------------------------------
